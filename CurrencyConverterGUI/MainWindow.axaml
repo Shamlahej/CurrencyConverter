@@ -1,0 +1,14 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="CurrencyConverterGUI.MainWindow"
+        Title="CurrencyConverterGUI">
+    
+        <Grid Background="{DynamicResource Theme_BackgroundBrush}">
+                <TextBlock FontSize="23" Margin="32,32,0,0" HorizontalAlignment="Left" VerticalAlignment="Top" Text="Currency converter DKK/EUR"/>
+                <TextBox TextChanged="DkkAmountTextBox_OnTextChanged" Name="DkkAmountTextBox" Text="0" Margin="32,72,0,0" HorizontalAlignment="Left" VerticalAlignment="Top" Width="120" Height="32" />
+                <TextBox Name="EurAmountTextBox" Text="0" Margin="32,208,0,0" HorizontalAlignment="Left" VerticalAlignment="Top" Width="120" Height="32" />
+        </Grid>
+</Window>
